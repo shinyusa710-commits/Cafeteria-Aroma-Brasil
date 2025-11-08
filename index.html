@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="pt-br>
+<head>
+    <meta charset="UTf-8">
+    <meta charset="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cafeteria Aroma Brasil</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<header>
+    <img src="imagens/logo.png" alt="Logo da Cafeteria Aroma Brasil" class="banner-logo">
+</header>
+
+<main>
+    <h1>Bem-vindo à Cafeteria Aroma Brasil</h1>
+    <p>
+        Aqui você encontra cafés especiais, ambiente acolhedor e sabores que despertam
+        memórias. Venha viver uma pausa deliciosa do seu dia. ☕✨
+    </p>
+</main>
+
+<section class="cardapio">
+    <h2>Nosso Cardápio</h2>
+
+   <div class="grid-cardapio">
+
+<a class="item" target="_blank"
+   href="https://wa.me/5511999999999?text=Olá! Gostaria de pedir um Café Coado.">
+    <img src="imagens/produtos/cafe-coado.jpg" alt="Café Coado">
+    <h3>Café Coado</h3>
+    <p>R$ 4,00</p>
+</a>
+
+<a class="item" target="_blank"
+   href="https://wa.me/5511999999999?text=Olá! Gostaria de pedir um Cappuccino.">
+    <img src="imagens/produtos/cappuccino.jpg" alt="Cappuccino">
+    <h3>Cappuccino</h3>
+    <p>R$ 9,00</p>
+</a>
+
+<a class="item" target="_blank"
+   href="https://wa.me/5511999999999?text=Olá! Gostaria de pedir um Latte Cremoso.">
+    <img src="imagens/produtos/latte.jpg" alt="Latte Cremoso">
+    <h3>Latte Cremoso</h3>
+    <p>R$ 10,00</p>
+</a>
+
+<a class="item" target="_blank"
+   href="https://wa.me/5511999999999?text=Olá! Gostaria de pedir um Pão de Queijo.">
+    <img src="imagens/produtos/pao-de-queijo.jpg" alt="Pão de Queijo">
+    <h3>Pão de Queijo</h3>
+    <p>R$ 4,00</p>
+</a>
+
+<a class="item" target="_blank"
+   href="https://wa.me/5511999999999?text=Olá! Gostaria de pedir um Croissant.">
+    <img src="imagens/produtos/croissant.jpg" alt="Croissant">
+    <h3>Croissant</h3>
+    <p>R$ 7,00</p>
+</a>
+
+<a class="item" target="_blank"
+   href="https://wa.me/5511999999999?text=Olá! Gostaria de pedir um Misto Quente.">
+    <img src="imagens/produtos/misto-quente.jpg" alt="Misto Quente">
+    <h3>Misto Quente</h3>
+    <p>R$ 8,50</p>
+</a>
+
+<a class="item" target="_blank"
+   href="https://wa.me/5511999999999?text=Olá! Gostaria de pedir um Bolo de Cenoura com Chocolate.">
+    <img src="imagens/produtos/bolo-cenoura.jpg" alt="Bolo de Cenoura com Chocolate">
+    <h3>Bolo de Cenoura com Chocolate</h3>
+    <p>R$ 6,00</p>
+</a>
+
+<a class="item" target="_blank"
+   href="https://wa.me/5511999999999?text=Olá! Gostaria de pedir uma Torta de Limão.">
+    <img src="imagens/produtos/torta-limao.jpg" alt="Torta de Limão">
+    <h3>Torta de Limão</h3>
+    <p>R$ 12,00</p>
+</a>
+
+<a class="item" target="_blank"
+   href="https://wa.me/5511999999999?text=Olá! Gostaria de pedir um Brigadeiro Gourmet.">
+    <img src="imagens/produtos/brigadeiro.jpg" alt="Brigadeiro Gourmet">
+    <h3>Brigadeiro Gourmet</h3>
+    <p>R$ 4,50</p>
+</a>
+
+</div>
+</section>
+
+<footer>
+    <p>&copy; 2025 - Cafeteria Aroma Brasil</p>
+</footer>
+  <script>
+        const botoes = document.querySelectorAll(".categoria");
+        const grupos = document.querySelectorAll(".itens");
+
+        botoes.forEach(botao => {
+            botao.addEventListener("click", () => {
+                grupos.forEach(g => g.style.display = "none");
+                const alvo = botao.getAttribute("data-target");
+                document.getElementById(alvo).style.display = "block";
+            });
+        });
+    </script>
+<a href="https://wa.me/5511999999999?text=Olá! Gostaria de fazer um pedido."
+   class="whats-fixed" target="_blank">
+   <img src="imagens/whatsapp-icon.jpg" alt="WhatsApp">
+</a>
+</body> 
+</html>
